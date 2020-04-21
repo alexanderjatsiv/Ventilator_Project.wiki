@@ -14,6 +14,8 @@ Once you're in that directory do these commands:
 
 `git remote add origin <web address>`
 
+`git clone <web address>`
+
 The web address can be found on the home page of the repository where it says to clone said repository. Just copy and paste it into that spot. After that do this command:
 
 `git pull`
