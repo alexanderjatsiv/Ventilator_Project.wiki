@@ -8,6 +8,8 @@ Change directory to where that file is placed:
 
 Once you're in that directory do these commands:
 
+`git config --global user.email "email"`
+
 `git init`
 
 `git remote add origin <web address>`
