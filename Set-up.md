@@ -2,7 +2,7 @@
 Desktop:
 Make a new file on your desktop where ever you feel comfortable.
 Open up Git Bash
-Change directory to where that file is placed
+Change directory to where that file is placed:
 `cd <directory>`
 
 Once you're in that directory do these commands:
